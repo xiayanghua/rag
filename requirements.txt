@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+sentence-transformers==2.7.0
+transformers==4.39.0
+tokenizers==0.15.2
+faiss-cpu
+pypdf
+torch
+numpy>=1.19.5,<1.27
+requests>=2.26.0
+packaging<25
