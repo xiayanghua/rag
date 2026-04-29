@@ -1,4 +1,4 @@
-# 🧠 Mini-RAG-Terminal
+#  Mini-RAG-Terminal
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![LangChain](https://img.shields.io/badge/LangChain-Enabled-green.svg)
